@@ -139,8 +139,8 @@ src/
 
 Biswajit Panda
 
-- GitHub: https://github.com/yourusername
-- LinkedIn: https://linkedin.com/in/yourusername
+- GitHub: 
+- LinkedIn: 
 
 ---
 
